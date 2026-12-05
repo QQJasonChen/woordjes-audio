@@ -2,6 +2,9 @@
 
 荷蘭文單字 App「Woordjes」的發音音檔 CDN（GitHub Pages）。
 
+> **著作權所有 © 2026 QQ Chen，保留一切權利。** 本儲存庫公開只是為了讓 Woordjes App 與 dutch-exam-ace.com 串流播放，**不代表授權**。未經書面同意不得複製、轉載、大量下載、爬取或用於訓練 AI 模型。詳見 [LICENSE](LICENSE)。
+> Copyright © 2026 QQ Chen. All rights reserved. Public hosting is for streaming by the Woordjes app and dutch-exam-ace.com only; no license is granted. See [LICENSE](LICENSE).
+
 - `audio/w_<id>.mp3`：單字發音。
 - `audio/e_<id>.mp3`、`e2_`…`e5_`：例句發音。
 - A1／A2 現有例句：共 7,314 個 MP3 音檔 key，經 YouMind 生成，實際模型為 `eleven_v4`，聲線為 `EkK5I93UQWFDigLMpZcX`，語言為 `nl-NL`。
